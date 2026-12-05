@@ -145,8 +145,8 @@ footer a{color:var(--accent-text); text-decoration:none}
     <h2><span class="num">2</span>本应用在本机处理的数据</h2>
     <ul>
       <li><strong>你选择的音频、视频文件与转换结果：</strong>只在你指定的位置读写。转换由随程序安装的本地组件完成，文件内容不会被发送到任何服务器。</li>
-      <li><strong>应用设置：</strong>语言、默认输出格式、码率与采样率、输出目录、右键菜单开关等，保存在本机 <code>%LOCALAPPDATA%\NiceDevin\AudioLocal</code> 目录下的设置文件。删除该目录即可清除这些设置。</li>
-      <li><strong>本地日志：</strong>程序出错时会把简短的技术信息写入同一目录下的日志文件，仅用于在本机排查问题，不随应用发送出去。</li>
+      <li><strong>应用设置：</strong>语言、默认输出格式、码率与采样率、输出目录、右键菜单开关等，保存在本机 <code>%LOCALAPPDATA%\NiceDevin\AudioLocal</code> 目录下的设置文件（也就是你用户文件夹里的应用数据目录）。删除该目录即可清除这些设置。</li>
+      <li><strong>本地日志：</strong>程序出错时会把简短的出错信息写入同一目录下的记录文件，仅用于在本机排查问题，不随应用发送出去。</li>
     </ul>
   </section>
 
@@ -192,8 +192,8 @@ footer a{color:var(--accent-text); text-decoration:none}
     <h2><span class="num">2</span>Data the app handles on your device</h2>
     <ul>
       <li><strong>Audio and video files you select, and the converted output:</strong> read and written only at the locations you choose. Conversion is performed by a local component installed with the app; file contents are not sent to any server.</li>
-      <li><strong>App settings:</strong> interface language, default output format, bitrate and sample rate, output folder, context-menu switches and similar preferences are stored in a settings file under <code>%LOCALAPPDATA%\NiceDevin\AudioLocal</code>. Deleting that folder clears them.</li>
-      <li><strong>Local logs:</strong> when something fails, the app writes short technical details to a log file in the same folder, used only for troubleshooting on that machine. It is not transmitted anywhere.</li>
+      <li><strong>App settings:</strong> interface language, default output format, bitrate and sample rate, output folder, context-menu switches and similar preferences are stored in a settings file under <code>%LOCALAPPDATA%\NiceDevin\AudioLocal</code> — that is, the app data folder inside your user folder. Deleting that folder clears them.</li>
+      <li><strong>Local logs:</strong> when something fails, the app writes short error details to a record file in the same folder, used only for troubleshooting on that machine. It is not transmitted anywhere.</li>
     </ul>
   </section>
 
