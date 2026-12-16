@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AudioLocal 已迁移</title>
+<link rel="canonical" href="https://audio.nicedevin.top/">
+<script>
+(function () {
+  var SITE = "https://audio.nicedevin.top";
+  var path = location.pathname;
+  var targetPath = "/";
+
+  if (/\/zh-cn(\/|$)/i.test(path)) targetPath = "/zh-cn/";
+  else if (/\/en-us(\/|$)/i.test(path)) targetPath = "/en-us/";
+
+  if (/\/site-privacy(\/|$)/i.test(path)) targetPath = "/site-privacy/";
+  else if (/\/privacy(\/|$)/i.test(path)) targetPath = "/privacy/";
+
+  var target = new URL(SITE + targetPath);
+  var params = new URLSearchParams(location.search);
+  params.set("audiojiu", "1");
+  target.search = params.toString();
+  target.hash = location.hash;
+  location.replace(target.toString());
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://audio.nicedevin.top/?audiojiu=1"></noscript>
+</head>
+<body>
+  <p>页面已迁移到 <a href="https://audio.nicedevin.top/?audiojiu=1">audio.nicedevin.top</a>。</p>
+</body>
+</html>
