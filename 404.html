@@ -9,6 +9,7 @@
 <script>
 (function () {
   var SITE = "https://audio.nicedevin.top";
+  var FROM = "https://nicedevin.github.io/AudioLocal-Site";
   var path = location.pathname;
   var targetPath = "/";
 
@@ -20,15 +21,16 @@
 
   var target = new URL(SITE + targetPath);
   var params = new URLSearchParams(location.search);
-  params.set("audiojiu", "1");
+  params.delete("audiojiu");
+  params.set("from", FROM);
   target.search = params.toString();
   target.hash = location.hash;
   location.replace(target.toString());
 })();
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=https://audio.nicedevin.top/?audiojiu=1"></noscript>
+<noscript><meta http-equiv="refresh" content="0;url=https://audio.nicedevin.top/?from=https%3a%2f%2fnicedevin.github.io%2fAudioLocal-Site"></noscript>
 </head>
 <body>
-  <p>页面已迁移到 <a href="https://audio.nicedevin.top/?audiojiu=1">audio.nicedevin.top</a>。</p>
+  <p>页面已迁移到 <a href="https://audio.nicedevin.top/?from=https%3a%2f%2fnicedevin.github.io%2fAudioLocal-Site">audio.nicedevin.top</a>。</p>
 </body>
 </html>
